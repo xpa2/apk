@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>App Downloads</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    body {
+      background-color: #0f172a;
+      color: #f8fafc;
+      display: flex;
+      justify-content: center;
+      padding: 30px 16px;
+    }
+    .container {
+      width: 100%;
+      max-width: 600px;
+      text-align: center;
+    }
+    .logo {
+      max-width: 180px;
+      max-height: 120px;
+      width: auto;
+      height: auto;
+      margin: 0 auto 18px;
+      display: block;
+      border-radius: 12px;
+    }
+    h1 {
+      font-size: 28px;
+      margin-bottom: 8px;
+      color: #ffffff;
+    }
+    p.subtitle {
+      font-size: 16px;
+      color: #94a3b8;
+      margin-bottom: 28px;
+    }
+    .section-title {
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: #38bdf8;
+      margin: 24px 0 12px;
+      font-weight: 700;
+    }
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 20px;
+      margin-bottom: 14px;
+      font-size: 20px;
+      font-weight: 700;
+      text-decoration: none;
+      color: #ffffff;
+      background-color: #1e293b;
+      border: 2px solid #334155;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: background-color 0.2s, border-color 0.2s;
+    }
+    .btn:hover, .btn:focus {
+      background-color: #2563eb;
+      border-color: #60a5fa;
+      outline: none;
+    }
+    .btn span {
+      display: block;
+      font-size: 14px;
+      font-weight: 400;
+      color: #cbd5e1;
+      margin-top: 4px;
+    }
+    .guide-btn {
+      background-color: #0f2942;
+      border-color: #0284c7;
+    }
+    .tv-box {
+      display: none;
+      background-color: #1e293b;
+      border: 2px solid #38bdf8;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 16px;
+      text-align: left;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+    .tv-box h3 {
+      color: #38bdf8;
+      margin-bottom: 10px;
+      font-size: 18px;
+    }
+    .tv-box ul {
+      margin-left: 20px;
+      margin-bottom: 6px;
+    }
+    .tv-box li {
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- LOGO IMAGE -->
+    <img src="logo.jpg" alt="Logo" class="logo">
+
+    <h1>Download Player Apps</h1>
+    <p class="subtitle">Select your device below to install</p>
+
+    <!-- FIRESTICK & ANDROID -->
+    <div class="section-title">Firestick &amp; Android Devices</div>
+
+    <button class="btn guide-btn" onclick="toggleFirestick()">
+      1. First-Time Setup Guide (Read First)
+      <span>Required before installing XCIPTV or Smarters</span>
+    </button>
+
+    <div id="firestick-instructions" class="tv-box">
+      <h3>How to allow app installs on Firestick &amp; Android:</h3>
+      <ul>
+        <li><strong>Step 1 – Install Downloader:</strong> Go to your device's App Store / Search, type <strong>Downloader</strong> (by AFTVnews), and install it.</li>
+        <li><strong>Step 2 – Unlock Developer Options (Firestick):</strong> Go to <strong>Settings &rarr; My Fire TV &rarr; About</strong>. Highlight your Fire TV Stick name and press the center <strong>Select</strong> button <strong>7 times</strong> until it says <em>"No need, you are already a developer."</em></li>
+        <li><strong>Step 3 – Allow Unknown Apps:</strong> Press Back once, open <strong>Developer Options &rarr; Install unknown apps</strong>, and turn <strong>Downloader</strong> to <strong>ON</strong>. <em>(On Android TV/Google TV, go to Settings &rarr; Apps &rarr; Security &amp; Restrictions &rarr; Unknown sources &rarr; turn Downloader ON.)</em></li>
+        <li><strong>Step 4 – Install:</strong> Return to this page in Downloader, click your player button below, and click <strong>Install</strong>.</li>
+      </ul>
+    </div>
+    
+    <a class="btn" href="https://github.com/xpa2/apk/releases/download/7.0/XCIPTV_7.0.1.apk">
+      2. Download XCIPTV
+      <span>For Firestick, Android TV &amp; Android Phones</span>
+    </a>
+
+    <a class="btn" href="https://github.com/xpa2/apk/releases/download/5.0/iptv-smarters-pro-5-0.apk">
+      2. Download IPTV Smarters Pro
+      <span>For Firestick, Android TV &amp; Android Phones</span>
+    </a>
+
+        <!-- APPLE / iOS -->
+    <div class="section-title">iPhone, iPad &amp; Apple TV</div>
+    
+    <a class="btn" href="https://apps.apple.com/us/app/uhf-love-your-iptv-player/id6443751726" target="_blank">
+      Download UHF App
+      <span>Opens Official Apple App Store</span>
+    </a>
+
+
+    <!-- LG & SAMSUNG SMART TV -->
+    <div class="section-title">LG &amp; Samsung Smart TVs</div>
+    
+    <button class="btn guide-btn" onclick="toggleTV()">
+      LG &amp; Samsung Setup Guide
+      <span>Click to view Smart TV App Store instructions</span>
+    </button>
+
+    <div id="tv-instructions" class="tv-box">
+      <h3>How to install the REAL Smarters App on LG &amp; Samsung TV:</h3>
+      <ul>
+        <li><strong>Step 1 – Open TV App Store:</strong> On <strong>Samsung TV</strong>, open <strong>Apps</strong> and search <em>Smarters Pro</em> or <em>IPTV Smarters Pro</em>. On <strong>LG TV</strong>, open <strong>LG Content Store / Apps</strong> and search <em>Smarters Pro Original</em> or <em>IPTVSmartersPro</em>.</li>
+        <li><strong>Step 2 – Check the Developer (Avoid Clones!):</strong> Only install the app developed by <strong>WHMCS Smarters</strong> or <strong>TECH SMARTERS PRIVATE LIMITED</strong>. Ignore all other look-alike apps.</li>
+        <li><strong>Step 3 – Do NOT Pay for Activation:</strong> The real app is free and goes straight to the login screen. If an app asks for a MAC address payment or trial fee, delete it.</li>
+        <li><strong>Step 4 – Login:</strong> Select <strong>Login with Xtream Codes API</strong> and enter your Name, Username, Password, and Server URL.</li>
+      </ul>
+    </div>
+  </div>
+
+  <script>
+    function toggleFirestick() {
+      var box = document.getElementById("firestick-instructions");
+      box.style.display = (box.style.display === "block") ? "none" : "block";
+    }
+    function toggleTV() {
+      var box = document.getElementById("tv-instructions");
+      box.style.display = (box.style.display === "block") ? "none" : "block";
+    }
+  </script>
+
+</body>
+</html>
