@@ -16,7 +16,7 @@
       color: #f8fafc;
       display: flex;
       justify-content: center;
-      padding: 30px 16px;
+      padding: 24px 16px;
     }
     .container {
       width: 100%;
@@ -24,37 +24,58 @@
       text-align: center;
     }
     .logo {
-      max-width: 180px;
-      max-height: 120px;
+      max-width: 160px;
+      max-height: 110px;
       width: auto;
       height: auto;
-      margin: 0 auto 18px;
+      margin: 0 auto 14px;
       display: block;
       border-radius: 12px;
     }
     h1 {
-      font-size: 28px;
-      margin-bottom: 8px;
+      font-size: 26px;
+      margin-bottom: 6px;
       color: #ffffff;
     }
     p.subtitle {
-      font-size: 16px;
+      font-size: 15px;
       color: #94a3b8;
-      margin-bottom: 28px;
+      margin-bottom: 22px;
     }
     .section-title {
       font-size: 14px;
       text-transform: uppercase;
       letter-spacing: 1.5px;
       color: #38bdf8;
-      margin: 24px 0 12px;
+      margin: 22px 0 10px;
       font-weight: 700;
+    }
+    .info-card {
+      background-color: #1e293b;
+      border: 2px solid #0284c7;
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-bottom: 14px;
+      text-align: left;
+      font-size: 15px;
+      line-height: 1.45;
+    }
+    .info-card h3 {
+      color: #38bdf8;
+      margin-bottom: 8px;
+      font-size: 17px;
+    }
+    .info-card ul {
+      margin-left: 18px;
+    }
+    .info-card li {
+      margin-bottom: 8px;
     }
     .btn {
       display: block;
       width: 100%;
-      padding: 20px;
-      margin-bottom: 14px;
+      padding: 18px;
+      margin-bottom: 12px;
       font-size: 20px;
       font-weight: 700;
       text-decoration: none;
@@ -62,8 +83,6 @@
       background-color: #1e293b;
       border: 2px solid #334155;
       border-radius: 12px;
-      cursor: pointer;
-      transition: background-color 0.2s, border-color 0.2s;
     }
     .btn:hover, .btn:focus {
       background-color: #2563eb;
@@ -76,39 +95,6 @@
       font-weight: 400;
       color: #cbd5e1;
       margin-top: 4px;
-    }
-    .guide-btn {
-      background-color: #0f2942;
-      border-color: #0284c7;
-      list-style: none;
-    }
-    .guide-btn::-webkit-details-marker {
-      display: none;
-    }
-    details {
-      margin-bottom: 14px;
-    }
-    .tv-box {
-      background-color: #1e293b;
-      border: 2px solid #38bdf8;
-      border-radius: 12px;
-      padding: 20px;
-      margin-top: 8px;
-      text-align: left;
-      font-size: 16px;
-      line-height: 1.5;
-    }
-    .tv-box h3 {
-      color: #38bdf8;
-      margin-bottom: 10px;
-      font-size: 18px;
-    }
-    .tv-box ul {
-      margin-left: 20px;
-      margin-bottom: 6px;
-    }
-    .tv-box li {
-      margin-bottom: 10px;
     }
   </style>
 </head>
@@ -124,29 +110,21 @@
     <!-- FIRESTICK, ONN & ANDROID -->
     <div class="section-title">Firestick, Onn &amp; Android Devices</div>
 
-    <details>
-      <summary class="btn guide-btn">
-        1. First-Time Setup Guide (Read First)
-        <span>Click to open instructions before installing</span>
-      </summary>
-      <div class="tv-box">
-        <h3>How to allow app installs on Firestick, Onn &amp; Android:</h3>
-        <ul>
-          <li><strong>Step 1 – Install Downloader:</strong> Go to your device's App Store / Search, type <strong>Downloader</strong> (by AFTVnews), and install it.</li>
-          <li><strong>Step 2 – Onn Stick &amp; Google TV:</strong> Go to <strong>Settings &rarr; Apps &rarr; Security &amp; Restrictions &rarr; Unknown sources</strong>, and turn <strong>Downloader</strong> to <strong>ON</strong>. <em>(If Unknown sources is hidden, go to Settings &rarr; System &rarr; About and click <strong>Android TV OS build</strong> 7 times first.)</em></li>
-          <li><strong>Step 3 – Amazon Firestick:</strong> Go to <strong>Settings &rarr; My Fire TV &rarr; About</strong>, highlight your Fire TV Stick name, and press <strong>Select</strong> <strong>7 times</strong>. Press Back, open <strong>Developer Options &rarr; Install unknown apps</strong>, and turn <strong>Downloader</strong> to <strong>ON</strong>.</li>
-          <li><strong>Step 4 – Install:</strong> Return to this page in Downloader, click your player button below, and click <strong>Install</strong>.</li>
-        </ul>
-      </div>
-    </details>
+    <div class="info-card">
+      <h3>Step 1: First-Time Setup (Required)</h3>
+      <ul>
+        <li><strong>Onn Stick / Google TV:</strong> Go to <strong>Settings &rarr; Apps &rarr; Security &amp; Restrictions &rarr; Unknown sources</strong> &rarr; turn <strong>Downloader ON</strong>. <em>(If hidden, click <strong>Settings &rarr; System &rarr; About &rarr; Android TV OS build</strong> 7 times first.)</em></li>
+        <li><strong>Firestick:</strong> Go to <strong>Settings &rarr; My Fire TV &rarr; About</strong> &rarr; click your Fire TV name <strong>7 times</strong>. Press Back, open <strong>Developer Options &rarr; Install unknown apps</strong> &rarr; turn <strong>Downloader ON</strong>.</li>
+      </ul>
+    </div>
     
     <a class="btn" href="https://github.com/xpa2/apk/releases/download/7.0/XCIPTV_7.0.1.apk">
-      2. Download XCIPTV
+      Step 2: Download XCIPTV
       <span>For Firestick, Onn, Android TV &amp; Phones</span>
     </a>
 
     <a class="btn" href="https://github.com/xpa2/apk/releases/download/5.0/iptv-smarters-pro-5-0.apk">
-      2. Download IPTV Smarters Pro
+      Step 2: Download IPTV Smarters Pro
       <span>For Firestick, Onn, Android TV &amp; Phones</span>
     </a>
 
@@ -161,21 +139,14 @@
     <!-- LG & SAMSUNG SMART TV -->
     <div class="section-title">LG &amp; Samsung Smart TVs</div>
     
-    <details>
-      <summary class="btn guide-btn">
-        LG &amp; Samsung Setup Guide
-        <span>Click to view Smart TV App Store instructions</span>
-      </summary>
-      <div class="tv-box">
-        <h3>How to install the REAL Smarters App on LG &amp; Samsung TV:</h3>
-        <ul>
-          <li><strong>Step 1 – Open TV App Store:</strong> On <strong>Samsung TV</strong>, open <strong>Apps</strong> and search <em>Smarters Pro</em> or <em>IPTV Smarters Pro</em>. On <strong>LG TV</strong>, open <strong>LG Content Store / Apps</strong> and search <em>Smarters Pro Original</em> or <em>IPTVSmartersPro</em>.</li>
-          <li><strong>Step 2 – Check the Developer (Avoid Clones!):</strong> Only install the app developed by <strong>WHMCS Smarters</strong> or <strong>TECH SMARTERS PRIVATE LIMITED</strong>. Ignore all other look-alike apps.</li>
-          <li><strong>Step 3 – Do NOT Pay for Activation:</strong> The real app is free and goes straight to the login screen. If an app asks for a MAC address payment or trial fee, delete it.</li>
-          <li><strong>Step 4 – Login:</strong> Select <strong>Login with Xtream Codes API</strong> and enter your Name, Username, Password, and Server URL.</li>
-        </ul>
-      </div>
-    </details>
+    <div class="info-card">
+      <h3>How to Install the REAL Smarters App:</h3>
+      <ul>
+        <li><strong>Search TV Store:</strong> On <strong>Samsung TV</strong>, search <em>Smarters Pro</em> or <em>IPTV Smarters Pro</em>. On <strong>LG TV</strong>, search <em>Smarters Pro Original</em> or <em>IPTVSmartersPro</em>.</li>
+        <li><strong>Check Developer (Avoid Clones!):</strong> Only install the app by <strong>WHMCS Smarters</strong> or <strong>TECH SMARTERS PRIVATE LIMITED</strong>.</li>
+        <li><strong>Do NOT Pay Activation:</strong> The real app is free and goes straight to the Xtream Codes login screen.</li>
+      </ul>
+    </div>
   </div>
 
 </body>
